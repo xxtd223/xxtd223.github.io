@@ -9,7 +9,8 @@
                         <div class="figure float-right ml-4 mb-3 d-none d-md-block">
                             <img 
                                 src="{{ site.data.profile.portrait_url | relative_url }}" 
-                                class="figure-img img-fluid profile-portrait" 
+                                class="figure-img profile-portrait" 
+                                style="width: 200px; height: 200px; object-fit: cover;"
                                 alt="{{ site.data.profile.navbar_name }}"
                                 data-toggle="tooltip" 
                                 data-placement="top" 
@@ -32,7 +33,7 @@
                         <div class="text-profile-position">
                             {% for position in site.data.profile.positions %}
                             {% if position.logo -%}
-                            <img src="{{ position.logo | relative_url }}" alt="Logo" class="inline-badge"/>
+                            <img src="{{ position.logo | relative_url }}" alt="Logo" class="inline-badge" style="height: 24px; width: auto;"/>
                             {%- endif %}
                             {{ position.name }}<br/>
                             {% endfor %}

@@ -11,7 +11,7 @@
                                 {% for item in site.data.profile.education %}
                                 <li class="media mb-3">
                                     <div class="edu-logo-wrap">
-                                        <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}">
+                                        <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" style="width: 28px; height: 28px; object-fit: contain;">
                                     </div>
                                     <div class="media-body">
                                         <div class="font-weight-bold text-dark">{{ item.name }}</div>
@@ -36,7 +36,7 @@
                                 {% for item in site.data.profile.experience %}
                                 <li class="media mb-3">
                                     <div class="edu-logo-wrap">
-                                        <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}">
+                                        <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" style="width: 28px; height: 28px; object-fit: contain;">
                                     </div>
                                     <div class="media-body">
                                         <div class="font-weight-bold text-dark">{{ item.name }}</div>
