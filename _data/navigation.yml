@@ -5,7 +5,5 @@ pages:
   url: /
 - name: Publications
   url: /publications
-- name : Projects
+- name: Projects
   url: /projects
-#- name: Showcase
-#  url: /showcase
