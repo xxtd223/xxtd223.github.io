@@ -1,22 +1,24 @@
-<div class="row mt-3">
+<div class="row mt-4">
     <div class="col">
         <div class="card border-0 shadow-sm bg-white">
             <div class="card-body p-4">
                 <div class="row" data-masonry='{"percentPosition": true }'>
                     {% if site.data.profile.education %}
-                    <div class="col-md-6">
+                    <div class="col-md-6 mb-3 mb-md-0">
                         <div class="mx-2 my-1">
-                            <h6>Education</h6>
+                            <h6 class="section-sub-heading"><i class="fas fa-graduation-cap"></i> Education</h6>
                             <ul class="list-unstyled mb-1">
                                 {% for item in site.data.profile.education %}
-                                <li class="media mb-1">
-                                    <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" style="width: 32px; height: 32px; object-fit: contain;" class="mr-2 mt-1">
+                                <li class="media mb-3">
+                                    <div class="edu-logo-wrap">
+                                        <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}">
+                                    </div>
                                     <div class="media-body">
-                                        <div>{{ item.name }}</div>
-                                        <div class="small">{{ item.dept }}</div>
-                                        <div class="small d-flex">
-                                            <div>{{ item.position }}</div>
-                                            <div class="mt-auto ml-auto no-break"><em>{{ item.date }}</em></div>
+                                        <div class="font-weight-bold text-dark">{{ item.name }}</div>
+                                        {% if item.dept %}<div class="small text-muted">{{ item.dept }}</div>{% endif %}
+                                        <div class="small d-flex text-secondary mt-1">
+                                            <div class="pr-2">{{ item.position }}</div>
+                                            <div class="mt-auto ml-auto no-break tabular-date">{{ item.date }}</div>
                                         </div>
                                     </div>
                                 </li>
@@ -27,19 +29,21 @@
                     {% endif %}
 
                     {% if site.data.profile.experience %}
-                    <div class="col-md-6">
+                    <div class="col-md-6 mb-3 mb-md-0">
                         <div class="mx-2 my-1">
-                            <h6>Experience</h6>
+                            <h6 class="section-sub-heading"><i class="fas fa-briefcase"></i> Experience</h6>
                             <ul class="list-unstyled mb-1">
                                 {% for item in site.data.profile.experience %}
-                                <li class="media mb-1">
-                                    <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" style="width: 32px; height: 32px; object-fit: contain;" class="mr-2 mt-1">
+                                <li class="media mb-3">
+                                    <div class="edu-logo-wrap">
+                                        <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}">
+                                    </div>
                                     <div class="media-body">
-                                        <div>{{ item.name }}</div>
-                                        <div class="small">{{ item.dept }}</div>
-                                        <div class="small d-flex">
-                                            <div>{{ item.position }}</div>
-                                            <div class="mt-auto ml-auto no-break"><em>{{ item.date }}</em></div>
+                                        <div class="font-weight-bold text-dark">{{ item.name }}</div>
+                                        {% if item.dept %}<div class="small text-muted">{{ item.dept }}</div>{% endif %}
+                                        <div class="small d-flex text-secondary mt-1">
+                                            <div class="pr-2">{{ item.position }}</div>
+                                            <div class="mt-auto ml-auto no-break tabular-date">{{ item.date }}</div>
                                         </div>
                                     </div>
                                 </li>
@@ -52,13 +56,13 @@
                     {% if site.data.profile.awards %}
                     <div class="col-md-6">
                         <div class="mx-2 my-1">
-                            <h6>Honors & Awards</h6>
-                            <ul class="list small pl-3 mb-1">
+                            <h6 class="section-sub-heading"><i class="fas fa-award"></i> Honors & Awards</h6>
+                            <ul class="awards-list small">
                                 {% for item in site.data.profile.awards %}
                                 <li>
                                     <div class="d-flex">
-                                        <div>{{ item.name }}</div>
-                                        <div class="ml-auto mt-auto no-break"><em>{{ item.date }}</em></div>
+                                        <div class="pr-2">{{ item.name }}</div>
+                                        <div class="ml-auto mt-auto no-break tabular-date">{{ item.date }}</div>
                                     </div>
                                 </li>
                                 {% endfor %}

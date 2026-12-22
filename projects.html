@@ -12,8 +12,8 @@ body_attr: >-
     <div class="col-12 col-lg-10">
         {% for year in projects_by_year %}
         {% assign num_projects = year.items | size %}
-        <h2 class="pt-4" id="year-{{ year.name }}">{{ year.name }}</h2>
-        <div class="my-0 p-0 bg-white shadow-sm rounded-sm">
+        <h2 class="pt-4 year-heading" id="year-{{ year.name }}">{{ year.name }}</h2>
+        <div class="my-0 p-0 bg-white surface-card">
             {% for item in year.items %}
                 {% include widgets/project_item.html item=item hide_bottom_border=forloop.last first=forloop.first last=forloop.last %}
             {% endfor %}
